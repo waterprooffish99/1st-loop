@@ -11,7 +11,9 @@
 
 ## 🎯 Project Overview
 
-This project demonstrates a **fully autonomous email-based conversation loop** that manages a real marriage proposal conversation with zero human intervention between iterations. The system monitors, classifies, adapts, and responds to emails automatically following a sophisticated decision tree.
+This project demonstrates a **fully autonomous email-based conversation loop** that manages a simulated marriage proposal conversation with zero human intervention between iterations. The system monitors, classifies, adapts, and responds to emails automatically following a sophisticated decision tree.
+
+**Note**: This is a **demonstration/test project** using mock personas. Both email addresses used were controlled by the same person (Salman Hassan) for testing purposes. Character names (Ziaullah Khan, Zaiba Kareem) are fictional and used purely for scenario demonstration.
 
 ### Key Achievement
 ✅ **Successfully obtained explicit acceptance** through autonomous email exchange in ~17 minutes with 100% classification accuracy.
@@ -234,8 +236,10 @@ This project demonstrates key concepts in:
 
 ## 🤝 Contributors
 
-- **[Salman Hassan (Ziaullah Khan)](https://github.com/waterprooffish99)** - Project Creator & Loop Engineer
+- **[Salman Hassan](https://github.com/waterprooffish99)** - Project Creator & Loop Engineer
 - **[Claude (Anthropic)](https://claude.ai)** - Autonomous Agent Implementation & System Design
+
+**Note**: Character names used in the project scenario (Ziaullah Khan, Zaiba Kareem) are fictional personas created for demonstration purposes only.
 
 ---
 
@@ -249,7 +253,7 @@ MIT License - See [LICENSE](LICENSE) file for details
 
 This project represents a milestone in autonomous loop engineering, demonstrating that AI agents can manage sensitive, nuanced human interactions with appropriate respect, adaptability, and ethical constraints.
 
-**Special Note**: While this project used a marriage proposal as a demonstration case, the underlying loop engineering principles are broadly applicable to any autonomous email-based conversation system.
+**Important Disclaimer**: This is a **test/demonstration project** using mock scenarios. The conversation was between two email accounts controlled by the same person (Salman Hassan) for testing autonomous loop behavior. All character names (Ziaullah Khan, Zaiba Kareem) are fictional personas created solely for this demonstration. The underlying loop engineering principles are broadly applicable to any autonomous email-based conversation system.
 
 ---
 
