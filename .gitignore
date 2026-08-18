@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# Email credentials (never commit)
+*.env
+credentials.json
+gcp-oauth.keys.json
+
+# Logs
+*.log
+*.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Git
+.git/
+
+# Temporary files
+/tmp/
+*.tmp
+
+# MCP config (contains sensitive data)
+.claude/
+
+# Email monitoring state
+last_email_id.txt
+last_seen_id.txt
+new_reply.txt
